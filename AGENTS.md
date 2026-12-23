@@ -17,6 +17,7 @@ Guía breve para contribuir al proyecto Escritorio Digital (Vite + React + TS).
 - `npm run lint`: ejecuta ESLint sobre el proyecto.
 - `npm test`: pasa las pruebas unitarias (ver «Pruebas»).
 - `npm run deploy`: publica `dist/` en GitHub Pages (requiere permisos y `gh-pages`).
+- `public/google0f64171555c8a8ac.html` verifica la web en Google Search Console: si se borra, se pierde el acceso a sus datos.
 
 ## Estilo de Código y Nomenclatura
 - TypeScript y React con componentes funcionales y hooks.
